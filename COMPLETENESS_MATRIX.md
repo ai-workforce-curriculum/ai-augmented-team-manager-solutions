@@ -2,7 +2,7 @@
 
 AI Workforce Curriculum · Level 40 · [learning](https://github.com/ai-workforce-curriculum/ai-augmented-team-manager-learning) · [solutions](https://github.com/ai-workforce-curriculum/ai-augmented-team-manager-solutions)
 
-_Generated 2026-11-22 by `aicg org completeness`._
+_Generated 2026-12-06 by `aicg org completeness`._
 
 **Overall: 92%**
 
@@ -16,7 +16,7 @@ _Generated 2026-11-22 by `aicg org completeness`._
 | Module | Status | Words | Chapters | Exercises | Quiz | Solutions |
 |---|---|---|---|---|---|---|
 | `mod-101-ai-augmented-team-manager-position-and-contract` | ✅ Complete | 18,973 | 5 | 5 | — | 0/5 |
-| `mod-102-team-ai-adoption-and-roadmap` | ✅ Complete | 30,873 | 6 | 6 | — | 0/6 |
+| `mod-102-team-ai-adoption-and-roadmap` | ✅ Complete | 30,829 | 6 | 6 | — | 0/6 |
 | `mod-103-review-standards-and-eval-commissioning` | ✅ Complete | 37,824 | 7 | 7 | — | 7/7 |
 | `mod-104-productivity-measurement-and-ai-roi` | ✅ Complete | 40,719 | 9 | 6 | — | 6/6 |
 | `mod-105-team-ai-enablement-programs` | ✅ Complete | 41,681 | 8 | 5 | — | 5/5 |
